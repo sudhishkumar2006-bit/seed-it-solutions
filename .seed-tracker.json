@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T07:07:45.346Z"
+    },
+    "Q0.2": {
+      "questionId": "Q0.2",
+      "title": "Print Newline Escape Sequence",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
+      "lastSolvedAt": "2026-12-16T09:07:58.454Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T07:07:45.346Z"
+  "lastSynced": "2026-12-16T09:07:58.454Z"
 }
