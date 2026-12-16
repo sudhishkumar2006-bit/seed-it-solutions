@@ -65,8 +65,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.5-read-and-print-integer",
       "lastSolvedAt": "2026-12-16T09:23:30.118Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
+      "lastSolvedAt": "2026-12-16T15:56:02.538Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T09:23:30.118Z"
+  "lastSynced": "2026-12-16T15:56:02.538Z"
 }
