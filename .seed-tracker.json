@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
       "lastSolvedAt": "2026-12-16T09:09:46.603Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "lastSolvedAt": "2026-12-16T09:10:26.628Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T09:09:46.603Z"
+  "lastSynced": "2026-12-16T09:10:26.628Z"
 }
