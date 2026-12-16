@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
       "lastSolvedAt": "2026-12-16T15:56:02.538Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-16T15:56:07.289Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T15:56:02.538Z"
+  "lastSynced": "2026-12-16T15:56:07.289Z"
 }
