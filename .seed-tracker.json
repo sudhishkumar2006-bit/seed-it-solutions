@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "problems": {
+    "Q0.1": {
+      "questionId": "Q0.1",
+      "title": "Print Formatted Welcome Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
+      "lastSolvedAt": "2026-12-16T07:07:45.346Z"
+    }
+  },
+  "projects": [],
+  "lastSynced": "2026-12-16T07:07:45.346Z"
+}
