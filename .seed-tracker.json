@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-17T16:48:35.182Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T16:48:42.752Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:48:35.182Z"
+  "lastSynced": "2026-12-17T16:48:42.752Z"
 }
