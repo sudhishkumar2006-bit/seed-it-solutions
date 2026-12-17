@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-17T16:22:57.604Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T16:23:03.957Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:22:57.604Z"
+  "lastSynced": "2026-12-17T16:23:03.957Z"
 }
