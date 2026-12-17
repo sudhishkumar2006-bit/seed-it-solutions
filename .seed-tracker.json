@@ -157,9 +157,9 @@
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-17T16:23:03.957Z"
     },
-    "Q0.18": {
-      "questionId": "Q0.18",
-      "title": "Format Float with Variable Precision",
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -167,10 +167,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.18-format-float-with-variable-precision",
-      "lastSolvedAt": "2026-12-17T16:48:33.849Z"
+      "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
+      "lastSolvedAt": "2026-12-17T16:48:35.182Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:48:33.849Z"
+  "lastSynced": "2026-12-17T16:48:35.182Z"
 }
