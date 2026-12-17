@@ -31,14 +31,14 @@
       "questionId": "Q0.3",
       "title": "Print Percent Symbols",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
-      "lastSolvedAt": "2026-12-16T09:14:36.999Z"
+      "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
+      "lastSolvedAt": "2026-12-17T16:22:09.286Z"
     },
     "Q0.4": {
       "questionId": "Q0.4",
@@ -94,5 +94,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T15:56:07.289Z"
+  "lastSynced": "2026-12-17T16:22:09.286Z"
 }
