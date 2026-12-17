@@ -91,8 +91,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-16T15:56:07.289Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.7-print-float-with-3-decimals",
+      "lastSolvedAt": "2026-12-17T16:22:34.099Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:22:26.260Z"
+  "lastSynced": "2026-12-17T16:22:34.099Z"
 }
