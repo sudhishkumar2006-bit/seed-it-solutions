@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-18T04:22:36.401Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
+      "lastSolvedAt": "2026-12-18T04:22:52.440Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T04:22:44.428Z"
+  "lastSynced": "2026-12-18T04:22:52.440Z"
 }
