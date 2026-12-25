@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-18T04:23:00.604Z"
+    },
+    "Q0.269": {
+      "questionId": "Q0.269",
+      "title": "Most Frequent Character in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
+      "lastSolvedAt": "2026-12-25T03:08:55.271Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T04:23:00.604Z"
+  "lastSynced": "2026-12-25T03:08:55.271Z"
 }
